@@ -3,6 +3,7 @@ import { Montserrat, Cinzel, Tiro_Devanagari_Hindi } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { WhatsAppButton } from "@/components/ui/whatsapp-button";
 import { getInstituteAge } from "@/lib/constants";
 
 const montserrat = Montserrat({
@@ -52,6 +53,7 @@ export default function RootLayout({
         <Header />
         <main className="grow">{children}</main>
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );

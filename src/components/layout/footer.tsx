@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Music, Phone, MapPin, Clock, Video, Play } from "lucide-react";
+import { Music, Phone, MapPin, Clock, Facebook, Instagram, Youtube } from "lucide-react";
 import {
   getInstituteAge,
   DEVELOPER_NAME,
@@ -58,13 +58,23 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
-                <span>
-                  Tangol Kadam Ghat Mor, Sanchipatti, Hajipur, Bihar 844101
-                </span>
+                <a 
+                  href="https://maps.app.goo.gl/kQRurwaHtzMTSTs19" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  Tangol Kadam Chat Mor, Sanchipatti, Hajipur, Bihar 844101
+                </a>
               </li>
               <li className="flex items-center gap-3 text-sm text-foreground/70">
                 <Phone className="h-4 w-4 text-primary shrink-0" />
-                <span>+91 94725 56539</span>
+                <a 
+                  href="tel:+919472556539"
+                  className="hover:text-primary transition-colors"
+                >
+                  +91 94725 56539
+                </a>
               </li>
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <Clock className="h-4 w-4 text-primary shrink-0 mt-0.5" />
@@ -83,16 +93,31 @@ export function Footer() {
             </h3>
             <div className="flex gap-4 mb-6">
               <Link
-                href="https://www.facebook.com/LakshyaDeepMusicHajipur"
+                href="https://www.facebook.com/LDMusichajipur9santosh"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit our Facebook page"
                 className="text-foreground/70 hover:text-primary transition-colors"
               >
-                <Video className="h-5 w-5" />
+                <Facebook className="h-5 w-5" />
               </Link>
               <Link
-                href="#"
+                href="https://www.instagram.com/lakshydeep_sangeet__chitrkala_"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit our Instagram page"
                 className="text-foreground/70 hover:text-primary transition-colors"
               >
-                <Play className="h-5 w-5" />
+                <Instagram className="h-5 w-5" />
+              </Link>
+              <Link
+                href="https://www.youtube.com/@l.dmusichajipur9santosh280"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit our YouTube channel"
+                className="text-foreground/70 hover:text-primary transition-colors"
+              >
+                <Youtube className="h-5 w-5" />
               </Link>
             </div>
             <div className="rounded-lg bg-primary/5 p-4 border border-primary/10">
