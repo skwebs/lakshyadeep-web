@@ -70,6 +70,8 @@ export function Header() {
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-foreground focus:outline-none"
+              aria-label={isOpen ? "Close menu" : "Open menu"}
+              aria-expanded={isOpen}
             >
               {isOpen ? (
                 <X className="h-6 w-6" />

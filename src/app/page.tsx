@@ -2,6 +2,7 @@ import { Hero } from "@/components/sections/hero";
 import { Features } from "@/components/sections/features";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, GraduationCap, Award, ShieldCheck } from "lucide-react";
 import { getInstituteAge } from "@/lib/constants";
 
@@ -60,8 +61,14 @@ export default function Home() {
             </div>
             
             <div className="relative">
-              <div className="aspect-square rounded-2xl bg-muted overflow-hidden border-2 border-accent/20 flex items-center justify-center p-8 text-center italic text-foreground/40">
-                [High-quality Cultural Image Placeholder]
+              <div className="aspect-square rounded-2xl bg-muted overflow-hidden border-2 border-accent/20 relative">
+                <Image
+                  src="https://images.unsplash.com/photo-1514533212735-5df27d970db0?auto=format&fit=crop&q=80&w=800"
+                  alt="Indian Classical Music Session"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover"
+                />
               </div>
               <div className="absolute -bottom-6 -left-6 rounded-2xl bg-accent p-6 text-primary-foreground shadow-xl hidden sm:block">
                 <p className="text-4xl font-bold">4.7</p>
