@@ -10,13 +10,17 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <Hero />
-      
+
       {/* Affiliation Section */}
       <section className="bg-primary py-12 text-primary-foreground">
         <div className="container mx-auto px-4 text-center">
           <div className="flex flex-col items-center justify-center gap-4 md:flex-row md:gap-8">
-            <span className="text-lg font-medium opacity-80">Affiliated with</span>
-            <div className="font-display text-2xl font-bold tracking-widest sm:text-3xl">PRACHEEN KALA KENDRA</div>
+            <span className="text-lg font-medium opacity-80">
+              Affiliated with
+            </span>
+            <div className="font-display text-2xl font-bold tracking-widest sm:text-3xl">
+              PRACHEEN KALA KENDRA
+            </div>
             <span className="text-sm italic opacity-70">Chandigarh</span>
           </div>
         </div>
@@ -33,15 +37,19 @@ export default function Home() {
                 Achieve Academic Excellence in Arts
               </h2>
               <p className="mb-8 text-lg text-foreground/70">
-                We don't just teach art; we prepare you for a professional career. Our institute 
-                facilitates B.A. and M.A. degree programs through recognized university affiliations.
+                We don&apos;t just teach art; we prepare you for a professional
+                career. Our institute facilitates B.A. and M.A. degree programs
+                through recognized university affiliations.
               </p>
-              
+
               <ul className="mb-10 space-y-4">
                 {[
                   { icon: GraduationCap, text: "B.A. & M.A. Degree Courses" },
                   { icon: Award, text: "Recognized Certification" },
-                  { icon: ShieldCheck, text: `${getInstituteAge()}+ Years of Educational Excellence` }
+                  {
+                    icon: ShieldCheck,
+                    text: `${getInstituteAge()}+ Years of Educational Excellence`,
+                  },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3">
                     <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
@@ -59,7 +67,7 @@ export default function Home() {
                 </Link>
               </Button>
             </div>
-            
+
             <div className="relative">
               <div className="aspect-square rounded-2xl bg-muted overflow-hidden border-2 border-accent/20 relative">
                 <Image
@@ -82,11 +90,15 @@ export default function Home() {
       {/* Weekend CTA */}
       <section className="bg-muted py-20">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="mb-4 font-display text-3xl font-bold text-primary sm:text-4xl">Visit Us This Sunday</h2>
-          <p className="hindi mb-8 text-xl text-primary/70 tracking-wide">इस रविवार हमसे मिलें</p>
+          <h2 className="mb-4 font-display text-3xl font-bold text-primary sm:text-4xl">
+            Visit Us This Sunday
+          </h2>
+          <p className="hindi mb-8 text-xl text-primary/70 tracking-wide">
+            इस रविवार हमसे मिलें
+          </p>
           <p className="mx-auto mb-10 max-w-xl text-lg text-foreground/70">
-            Join our specialized Sunday batches (9:00 AM – 5:00 PM) for personalized training 
-            from expert mentors.
+            Join our specialized Sunday batches (9:00 AM – 5:00 PM) for
+            personalized training from expert mentors.
           </p>
           <Button asChild size="lg" className="bg-primary">
             <Link href="/contact">Get Location & Directions</Link>

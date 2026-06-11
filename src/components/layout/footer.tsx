@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { Music, Phone, MapPin, Clock, Facebook, Instagram, Youtube } from "lucide-react";
+import Image from "next/image";
+import { Music, Phone, MapPin, Clock } from "lucide-react";
+import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 import {
   getInstituteAge,
   DEVELOPER_NAME,
@@ -16,8 +18,13 @@ export function Footer() {
           {/* Brand & Mission */}
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                <Music className="h-4 w-4" />
+              <div className="relative h-8 w-8 overflow-hidden rounded-full border border-accent/20">
+                <Image
+                  src="/logo.svg"
+                  alt="Lakshya Deep Logo"
+                  fill
+                  className="object-contain"
+                />
               </div>
               <span className="font-display text-lg font-bold text-primary">
                 Lakshya Deep
@@ -35,11 +42,11 @@ export function Footer() {
               Quick Links
             </h3>
             <ul className="space-y-2">
-              {["About", "Departments", "Academic", "Gallery", "Contact"].map(
+              {["Home", "About", "Departments", "Academic", "Gallery", "Contact"].map(
                 (item) => (
                   <li key={item}>
                     <Link
-                      href={`/${item.toLowerCase()}`}
+                      href={item === "Home" ? "/" : `/${item.toLowerCase()}`}
                       className="text-sm text-foreground/70 hover:text-primary transition-colors"
                     >
                       {item}
@@ -99,7 +106,7 @@ export function Footer() {
                 aria-label="Visit our Facebook page"
                 className="text-foreground/70 hover:text-primary transition-colors"
               >
-                <Facebook className="h-5 w-5" />
+                <FaFacebookF className="h-5 w-5" />
               </Link>
               <Link
                 href="https://www.instagram.com/lakshydeep_sangeet__chitrkala_"
@@ -108,7 +115,7 @@ export function Footer() {
                 aria-label="Visit our Instagram page"
                 className="text-foreground/70 hover:text-primary transition-colors"
               >
-                <Instagram className="h-5 w-5" />
+                <FaInstagram className="h-5 w-5" />
               </Link>
               <Link
                 href="https://www.youtube.com/@l.dmusichajipur9santosh280"
@@ -117,7 +124,7 @@ export function Footer() {
                 aria-label="Visit our YouTube channel"
                 className="text-foreground/70 hover:text-primary transition-colors"
               >
-                <Youtube className="h-5 w-5" />
+                <FaYoutube className="h-5 w-5" />
               </Link>
             </div>
             <div className="rounded-lg bg-primary/5 p-4 border border-primary/10">

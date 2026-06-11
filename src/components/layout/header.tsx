@@ -1,13 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { Music, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
+  { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/departments", label: "Departments" },
   { href: "/academic", label: "Academic" },
@@ -25,8 +27,14 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center gap-2">
             <Link href="/" className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                <Music className="h-6 w-6" />
+              <div className="relative h-10 w-10 overflow-hidden rounded-full border border-accent/20">
+                <Image
+                  src="/logo.svg"
+                  alt="Lakshya Deep Logo"
+                  fill
+                  className="object-contain"
+                  priority
+                />
               </div>
               <div className="hidden flex-col leading-none sm:flex">
                 <span className="font-display text-lg font-bold text-primary">
@@ -40,7 +48,7 @@ export function Header() {
           </div>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex md:items-center md:gap-6">
+          <nav className="hidden lg:flex lg:items-center lg:gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -66,7 +74,7 @@ export function Header() {
           </nav>
 
           {/* Mobile Menu Toggle */}
-          <div className="flex items-center md:hidden">
+          <div className="flex items-center lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="text-foreground focus:outline-none"
