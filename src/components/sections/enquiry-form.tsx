@@ -45,7 +45,6 @@ export function EnquiryForm() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
     // In a real scenario, this would send an email or save to a spreadsheet
     setIsSubmitted(true);
     form.reset();
