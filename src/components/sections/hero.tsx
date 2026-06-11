@@ -61,7 +61,7 @@ export function Hero() {
             <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
               <Link href="/contact">Apply for Admission</Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary/5">
+            <Button asChild size="lg" variant="outline" className="border-accent text-accent hover:bg-accent/5">
               <Link href="/departments">Explore Courses</Link>
             </Button>
           </motion.div>
