@@ -3,6 +3,7 @@
 import { MessageCircle } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { INSTITUTE_DETAILS } from "@/lib/constants";
 
 export function WhatsAppButton() {
   return (
@@ -14,7 +15,7 @@ export function WhatsAppButton() {
       className="fixed bottom-4 right-4 z-50 md:bottom-6 md:right-6"
     >
       <Link
-        href="https://wa.me/919472556539"
+        href={`https://wa.me/${INSTITUTE_DETAILS.contact.whatsapp}`}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"

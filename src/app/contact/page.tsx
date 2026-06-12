@@ -1,5 +1,6 @@
 import { EnquiryForm } from "@/components/sections/enquiry-form";
 import { Phone, MapPin, Clock, Mail } from "lucide-react";
+import { INSTITUTE_DETAILS } from "@/lib/constants";
 
 export default function ContactPage() {
   return (
@@ -36,8 +37,7 @@ export default function ContactPage() {
                     <div>
                       <h3 className="font-bold text-primary">Location</h3>
                       <p className="text-foreground/70">
-                        Tangol Kadam Ghat Mor, Sanchipatti, Hajipur, Bihar
-                        844101
+                        {INSTITUTE_DETAILS.address.full}
                       </p>
                     </div>
                   </div>
@@ -50,7 +50,7 @@ export default function ContactPage() {
                       <h3 className="font-bold text-primary">
                         Phone & WhatsApp
                       </h3>
-                      <p className="text-foreground/70">+91 94725 56539</p>
+                      <p className="text-foreground/70">{INSTITUTE_DETAILS.contact.phoneDisplay}</p>
                     </div>
                   </div>
 
@@ -60,9 +60,9 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <h3 className="font-bold text-primary">Sunday Hours</h3>
-                      <p className="text-foreground/70">09:00 AM – 05:00 PM</p>
+                      <p className="text-foreground/70">{INSTITUTE_DETAILS.hours.sunday}</p>
                       <p className="text-sm italic text-foreground/50">
-                        Mon-Sat: By appointment only
+                        {INSTITUTE_DETAILS.hours.other}
                       </p>
                     </div>
                   </div>
@@ -72,14 +72,14 @@ export default function ContactPage() {
               {/* Map Embed */}
               <div className="h-80 w-full overflow-hidden rounded-2xl border-2 border-accent/20">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.295118407768!2d85.19786189999999!3d25.6946511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5df108c1364d%3A0x31e5a2e9511927f3!2z4KSy4KSV4KWN4KS34KWN4KSv4KSm4KWA4KSqIOCkuOCkguCkl-ClgOCkpCDgpI_gpLXgpIIg4KSa4KS_4KSk4KWN4KSw4KSV4KSy4KS-IOCkquCljeCksOCktuCkv-CkleCljeCkt-CkoyDgpJXgpYfgpILgpKbgpY3gpLA!5e0!3m2!1sen!2sin!4v1781165095951!5m2!1sen!2sin"
+                  src={INSTITUTE_DETAILS.address.embedMap}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Lakshya Deep Location"
+                  title={`${INSTITUTE_DETAILS.name.short} Location`}
                 ></iframe>
               </div>
             </div>

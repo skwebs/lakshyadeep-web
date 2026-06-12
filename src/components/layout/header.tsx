@@ -8,6 +8,8 @@ import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 
+import { INSTITUTE_DETAILS } from "@/lib/constants";
+
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
@@ -30,7 +32,7 @@ export function Header() {
               <div className="relative h-10 w-10 overflow-hidden rounded-full border border-accent/20">
                 <Image
                   src="/logo.svg"
-                  alt="Lakshya Deep Logo"
+                  alt={`${INSTITUTE_DETAILS.name.short} Logo`}
                   fill
                   className="object-contain"
                   priority
@@ -38,10 +40,10 @@ export function Header() {
               </div>
               <div className="hidden flex-col leading-none sm:flex">
                 <span className="font-display text-lg font-bold text-primary">
-                  Lakshya Deep
+                  {INSTITUTE_DETAILS.name.short}
                 </span>
                 <span className="hindi text-xs text-primary/80">
-                  लक्ष्यदीप संस्थान
+                  {INSTITUTE_DETAILS.name.hindiShort}
                 </span>
               </div>
             </Link>

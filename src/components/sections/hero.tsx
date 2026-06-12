@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { getInstituteAge } from "@/lib/constants";
+import { getInstituteAge, INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
 
 export function Hero() {
   return (
@@ -20,7 +20,7 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="mb-6 inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary border border-primary/20"
           >
-            {getInstituteAge()}+ Years of Excellence
+            {INSTITUTE_AGE_DISPLAY}
           </motion.div>
 
           <motion.h1
@@ -29,8 +29,12 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="mb-4 font-display text-4xl font-bold tracking-tight text-primary sm:text-6xl lg:text-7xl"
           >
-            Lakshya Deep Sangeet & <br className="hidden sm:block" />
-            Chitrakala Prashikshan Kendra
+            {INSTITUTE_DETAILS.name.full.split("&").map((part, i) => (
+              <span key={i}>
+                {i > 0 && <br className="hidden sm:block" />}
+                {i > 0 ? `& ${part.trim()}` : part.trim()}
+              </span>
+            ))}
           </motion.h1>
 
           <motion.h2
@@ -39,7 +43,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="hindi mb-8 text-2xl font-medium text-primary/80 sm:text-3xl lg:text-4xl"
           >
-            लक्ष्यदीप संगीत एवं चित्रकला प्रशिक्षण केंद्र
+            {INSTITUTE_DETAILS.name.hindi}
           </motion.h2>
 
           <motion.p
@@ -49,7 +53,7 @@ export function Hero() {
             className="mb-10 max-w-2xl text-lg text-foreground/70"
           >
             Nurturing talent in Indian Classical Music, Dance, and Fine Arts. 
-            Facilitating recognized B.A. and M.A. degree courses through Pracheen Kala Kendra.
+            Facilitating recognized B.A. and M.A. degree courses through {INSTITUTE_DETAILS.affiliation.name}.
           </motion.p>
 
           <motion.div

@@ -1,6 +1,7 @@
 import { GraduationCap, Award, BookOpen, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import { INSTITUTE_DETAILS } from "@/lib/constants";
 
 export default function AcademicPage() {
   return (
@@ -18,8 +19,8 @@ export default function AcademicPage() {
             <div>
               <h2 className="mb-6 font-display text-3xl font-bold text-primary">B.A. & M.A. Degree Courses</h2>
               <p className="mb-8 text-lg text-foreground/70">
-                Lakshya Deep facilitates recognized Bachelor’s and Master’s degree programs 
-                in Music, Dance, and Fine Arts. Through our affiliation with **Pracheen Kala Kendra**, 
+                {INSTITUTE_DETAILS.name.short} facilitates recognized Bachelor’s and Master’s degree programs 
+                in Music, Dance, and Fine Arts. Through our affiliation with **{INSTITUTE_DETAILS.affiliation.name}**, 
                 students can earn university-equivalent degrees that are valid for government 
                 jobs and higher education.
               </p>
@@ -56,7 +57,7 @@ export default function AcademicPage() {
               <BookOpen className="mb-6 h-12 w-12 text-primary" />
               <h3 className="mb-4 font-display text-2xl font-bold text-primary">Examination Process</h3>
               <p className="mb-6 text-foreground/70">
-                Examinations are conducted annually by Pracheen Kala Kendra. Our institute 
+                Examinations are conducted annually by {INSTITUTE_DETAILS.affiliation.name}. Our institute 
                 serves as a primary guidance center, helping students with registration, 
                 syllabus coverage, and practical training.
               </p>

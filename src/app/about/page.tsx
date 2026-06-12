@@ -1,5 +1,5 @@
 import { ShieldCheck, Target, Heart } from "lucide-react";
-import { getInstituteAge } from "@/lib/constants";
+import { getInstituteAge, INSTITUTE_DETAILS } from "@/lib/constants";
 
 export default function AboutPage() {
   return (
@@ -18,13 +18,13 @@ export default function AboutPage() {
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="mb-8 font-display text-3xl font-bold text-primary">Our Journey</h2>
             <p className="mb-6 text-lg text-foreground/70 leading-relaxed">
-              For over {getInstituteAge()} years, Lakshya Deep Sangeet & Chitrakala Prashikshan Kendra has been 
+              For over {getInstituteAge()} years, {INSTITUTE_DETAILS.name.full} has been 
               a cornerstone of artistic education in Hajipur, Bihar. Founded with a vision to 
               bridge the gap between traditional Indian arts and modern education, we have 
               nurtured thousands of students in music, dance, and fine arts.
             </p>
             <p className="text-lg text-foreground/70 leading-relaxed">
-              Our affiliation with **Pracheen Kala Kendra** ensures that our students receive 
+              Our affiliation with **{INSTITUTE_DETAILS.affiliation.name}** ensures that our students receive 
               recognized certification and have the opportunity to pursue higher academic 
               degrees (B.A./M.A.) in their chosen artistic fields.
             </p>
@@ -39,12 +39,12 @@ export default function AboutPage() {
             {[
               {
                 title: "Our Mission",
-                desc: "To provide world-class training in Indian classical arts while maintaining the Guru-Shishya tradition in a modern setting.",
+                desc: `To provide world-class training in Indian classical arts while maintaining the Guru-Shishya tradition in a modern setting.`,
                 icon: Target
               },
               {
                 title: "Our Affiliation",
-                desc: "Facilitating professional degrees and recognized certifications through Pracheen Kala Kendra, Chandigarh.",
+                desc: `Facilitating professional degrees and recognized certifications through ${INSTITUTE_DETAILS.affiliation.full}.`,
                 icon: ShieldCheck
               },
               {

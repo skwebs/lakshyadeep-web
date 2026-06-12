@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, GraduationCap, Award, ShieldCheck } from "lucide-react";
-import { getInstituteAge } from "@/lib/constants";
+import { getInstituteAge, INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
 
 export default function Home() {
   return (
@@ -19,9 +19,9 @@ export default function Home() {
               Affiliated with
             </span>
             <div className="font-display text-2xl font-bold tracking-widest sm:text-3xl">
-              PRACHEEN KALA KENDRA
+              {INSTITUTE_DETAILS.affiliation.name.toUpperCase()}
             </div>
-            <span className="text-sm italic opacity-70">Chandigarh</span>
+            <span className="text-sm italic opacity-70">{INSTITUTE_DETAILS.affiliation.city}</span>
           </div>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function Home() {
                   { icon: Award, text: "Recognized Certification" },
                   {
                     icon: ShieldCheck,
-                    text: `${getInstituteAge()}+ Years of Educational Excellence`,
+                    text: INSTITUTE_AGE_DISPLAY,
                   },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3">

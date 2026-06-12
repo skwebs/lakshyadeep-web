@@ -6,6 +6,7 @@ import {
   getInstituteAge,
   DEVELOPER_NAME,
   DEVELOPER_URL,
+  INSTITUTE_DETAILS,
 } from "@/lib/constants";
 
 export function Footer() {
@@ -21,13 +22,13 @@ export function Footer() {
               <div className="relative h-8 w-8 overflow-hidden rounded-full border border-accent/20">
                 <Image
                   src="/logo.svg"
-                  alt="Lakshya Deep Logo"
+                  alt={`${INSTITUTE_DETAILS.name.short} Logo`}
                   fill
                   className="object-contain"
                 />
               </div>
               <span className="font-display text-lg font-bold text-primary">
-                Lakshya Deep
+                {INSTITUTE_DETAILS.name.short}
               </span>
             </Link>
             <p className="text-sm text-foreground/70 leading-relaxed">
@@ -66,28 +67,28 @@ export function Footer() {
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                 <a 
-                  href="https://maps.app.goo.gl/kQRurwaHtzMTSTs19" 
+                  href={INSTITUTE_DETAILS.address.googleMaps} 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors"
                 >
-                  Tangol Kadam Chat Mor, Sanchipatti, Hajipur, Bihar 844101
+                  {INSTITUTE_DETAILS.address.full}
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm text-foreground/70">
                 <Phone className="h-4 w-4 text-primary shrink-0" />
                 <a 
-                  href="tel:+919472556539"
+                  href={`tel:${INSTITUTE_DETAILS.contact.phone.replace(/\s/g, "")}`}
                   className="hover:text-primary transition-colors"
                 >
-                  +91 94725 56539
+                  {INSTITUTE_DETAILS.contact.phoneDisplay}
                 </a>
               </li>
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <Clock className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold block">Sundays Only</span>
-                  <span>09:00 AM – 05:00 PM</span>
+                  <span>{INSTITUTE_DETAILS.hours.sunday}</span>
                 </div>
               </li>
             </ul>
@@ -100,7 +101,7 @@ export function Footer() {
             </h3>
             <div className="flex gap-4 mb-6">
               <Link
-                href="https://www.facebook.com/LDMusichajipur9santosh"
+                href={INSTITUTE_DETAILS.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Visit our Facebook page"
@@ -109,7 +110,7 @@ export function Footer() {
                 <FaFacebookF className="h-5 w-5" />
               </Link>
               <Link
-                href="https://www.instagram.com/lakshydeep_sangeet__chitrkala_"
+                href={INSTITUTE_DETAILS.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Visit our Instagram page"
@@ -118,7 +119,7 @@ export function Footer() {
                 <FaInstagram className="h-5 w-5" />
               </Link>
               <Link
-                href="https://www.youtube.com/@l.dmusichajipur9santosh280"
+                href={INSTITUTE_DETAILS.social.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Visit our YouTube channel"
@@ -132,7 +133,7 @@ export function Footer() {
                 Affiliation
               </p>
               <p className="text-xs text-foreground/70">
-                Recognized by Pracheen Kala Kendra, Chandigarh.
+                Recognized by {INSTITUTE_DETAILS.affiliation.full}.
               </p>
             </div>
           </div>
@@ -140,8 +141,7 @@ export function Footer() {
 
         <div className="mt-12 border-t border-accent/10 pt-8 text-center">
           <p className="text-xs text-foreground/50">
-            &copy; {currentYear} Lakshya Deep Sangeet & Chitrakala Prashikshan
-            Kendra. All rights reserved.
+            &copy; {currentYear} {INSTITUTE_DETAILS.name.full}. All rights reserved.
           </p>
           <p className="mt-2 text-xs text-foreground/40">
             Designed & Developed by{" "}
