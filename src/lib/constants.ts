@@ -25,7 +25,7 @@ export const INSTITUTE_AGE_DISPLAY = `${getInstituteAge()}+ Years of Excellence`
  */
 export const INSTITUTE_DETAILS = {
   name: {
-    full: "Lakshyadeep Sangeet Evam Chitrakala Prashikshan Kendra",
+    full: "Lakshyadeep Sangeet evam chitrakala prashikshan Kendra",
     short: "Lakshyadeep",
     hindi: "लक्ष्यदीप संगीत एवं चित्रकला प्रशिक्षण केंद्र",
     hindiShort: "लक्ष्यदीप संस्थान",
@@ -38,7 +38,8 @@ export const INSTITUTE_DETAILS = {
     email: null,
   },
   address: {
-    full: "Tangol Kadam Ghat Mor, Sanchipatti, Hajipur, Bihar 844101",
+    full: "Tangaul kadam ghat mod, Hajipur, Vaishali, Bihar 844101",
+    hindi: "तंगौल कदम घाट मोड़ हाजीपुर वैशाली बिहार पिन 844101",
     googleMaps: "https://maps.app.goo.gl/kQRurwaHtzMTSTs19",
     embedMap: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.295118407768!2d85.19786189999999!3d25.6946511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed5df108c1364d%3A0x31e5a2e9511927f3!2z4KSy4KSV4KWN4KS34KWN4KSv4KSm4KWA4KSqIOCkuOCkguCkl-ClgOCkpCDgpI_gpLXgpIIg4KSa4KS_4KSk4KWN4KSw4KSV4KSy4KS-IOCkquCljeCksOCktuCkv-CkleCljeCkt-CkoyDgpJXgpYfgpILgpKbgpY3gpLA!5e0!3m2!1sen!2sin!4v1781165095951!5m2!1sen!2sin",
   },
