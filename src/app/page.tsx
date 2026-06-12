@@ -1,15 +1,17 @@
 import { Hero } from "@/components/sections/hero";
+import { InstitutionHead } from "@/components/sections/institution-head";
 import { Features } from "@/components/sections/features";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, GraduationCap, Award, ShieldCheck } from "lucide-react";
-import { getInstituteAge, INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
+import { INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
 
 export default function Home() {
   return (
     <div className="flex flex-col">
       <Hero />
+      <InstitutionHead />
 
       {/* Affiliation Section */}
       <section className="bg-primary py-12 text-primary-foreground">

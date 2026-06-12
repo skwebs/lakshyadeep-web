@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { getInstituteAge, INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
+import { INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
 
 export function Hero() {
   return (
