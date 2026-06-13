@@ -58,7 +58,7 @@ export const INSTITUTE_DETAILS = {
     designation: "Founder & Director",
     bio: "A dedicated artist and educator with over 15 years of experience in preserving and promoting Indian classical arts. Under his vision, Lakshyadeep has grown into a premier institution for cultural education in Hajipur.",
     message: "Welcome to Lakshyadeep Sangeet Evam Chitrakala Prashikshan Kendra. Our mission is to provide a platform where every student can explore their artistic potential and connect with our rich cultural heritage. We don't just teach art; we nurture souls and prepare the next generation of professional artists.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800", // Placeholder
+    image: "/santosh-sharma.jpg",
   },
   affiliation: {
     name: "Pracheen Kala Kendra",

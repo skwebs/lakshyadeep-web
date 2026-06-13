@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Music, Phone, MapPin, Clock } from "lucide-react";
+import { Phone, MapPin, Clock } from "lucide-react";
 import { FaFacebookF, FaInstagram, FaYoutube } from "react-icons/fa";
 import {
   getInstituteAge,
@@ -43,18 +43,23 @@ export function Footer() {
               Quick Links
             </h3>
             <ul className="space-y-2">
-              {["Home", "About", "Departments", "Academic", "Gallery", "Contact"].map(
-                (item) => (
-                  <li key={item}>
-                    <Link
-                      href={item === "Home" ? "/" : `/${item.toLowerCase()}`}
-                      className="text-sm text-foreground/70 hover:text-primary transition-colors"
-                    >
-                      {item}
-                    </Link>
-                  </li>
-                ),
-              )}
+              {[
+                "Home",
+                "About",
+                "Departments",
+                "Academic",
+                "Gallery",
+                "Contact",
+              ].map((item) => (
+                <li key={item}>
+                  <Link
+                    href={item === "Home" ? "/" : `/${item.toLowerCase()}`}
+                    className="text-sm text-foreground/70 hover:text-primary transition-colors"
+                  >
+                    {item}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -66,23 +71,30 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
-                <a 
-                  href={INSTITUTE_DETAILS.address.googleMaps} 
-                  target="_blank" 
+                <a
+                  href={INSTITUTE_DETAILS.address.googleMaps}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors"
                 >
                   {INSTITUTE_DETAILS.address.full}
                 </a>
               </li>
-              <li className="flex items-center gap-3 text-sm text-foreground/70">
-                <Phone className="h-4 w-4 text-primary shrink-0" />
-                <a 
-                  href={`tel:${INSTITUTE_DETAILS.contact.phone.replace(/\s/g, "")}`}
-                  className="hover:text-primary transition-colors"
-                >
-                  {INSTITUTE_DETAILS.contact.phoneDisplay}
-                </a>
+              <li className="flex items-start gap-3 text-sm text-foreground/70">
+                <Phone className="h-4 w-4 text-primary shrink-0 mt-0.5" />
+                <div className="flex flex-col">
+                  {INSTITUTE_DETAILS.contact.phoneDisplay
+                    .split(",")
+                    .map((num, i) => (
+                      <a
+                        key={i}
+                        href={`tel:${num.replace(/\s/g, "")}`}
+                        className="hover:text-primary transition-colors"
+                      >
+                        {num.trim()}
+                      </a>
+                    ))}
+                </div>
               </li>
               <li className="flex items-start gap-3 text-sm text-foreground/70">
                 <Clock className="h-4 w-4 text-primary shrink-0 mt-0.5" />
@@ -141,7 +153,8 @@ export function Footer() {
 
         <div className="mt-12 border-t border-accent/10 pt-8 text-center">
           <p className="text-xs text-foreground/50">
-            &copy; {currentYear} {INSTITUTE_DETAILS.name.full}. All rights reserved.
+            &copy; {currentYear} {INSTITUTE_DETAILS.name.full}. All rights
+            reserved.
           </p>
           <p className="mt-2 text-xs text-foreground/40">
             Designed & Developed by{" "}
@@ -149,7 +162,7 @@ export function Footer() {
               href={DEVELOPER_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium hover:text-primary transition-colors"
+              className="font-medium hover:text-primary underline transition-colors"
             >
               {DEVELOPER_NAME}
             </Link>

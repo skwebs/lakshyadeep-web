@@ -9,18 +9,18 @@ import { INSTITUTE_DETAILS, INSTITUTE_AGE_DISPLAY } from "@/lib/constants";
 
 export default function Home() {
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col overflow-x-hidden">
       <Hero />
       <InstitutionHead />
 
       {/* Affiliation Section */}
-      <section className="bg-primary py-12 text-primary-foreground">
+      <section className="bg-primary py-12 text-primary-foreground overflow-hidden">
         <div className="container mx-auto px-4 text-center">
           <div className="flex flex-col items-center justify-center gap-4 md:flex-row md:gap-8">
             <span className="text-lg font-medium opacity-80">
               Affiliated with
             </span>
-            <div className="font-display text-2xl font-bold tracking-widest sm:text-3xl">
+            <div className="font-display text-2xl font-bold tracking-wider sm:text-3xl sm:tracking-widest">
               {INSTITUTE_DETAILS.affiliation.name.toUpperCase()}
             </div>
             <span className="text-sm italic opacity-70">{INSTITUTE_DETAILS.affiliation.city}</span>
@@ -31,7 +31,7 @@ export default function Home() {
       <Features />
 
       {/* Trust & Academic Section */}
-      <section className="py-20 lg:py-32">
+      <section className="py-20 lg:py-32 overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
             <div>
@@ -90,7 +90,7 @@ export default function Home() {
       </section>
 
       {/* Weekend CTA */}
-      <section className="bg-muted py-20">
+      <section className="bg-muted py-20 overflow-hidden">
         <div className="container mx-auto px-4 text-center">
           <h2 className="mb-4 font-display text-3xl font-bold text-primary sm:text-4xl">
             Visit Us This Sunday

@@ -23,7 +23,7 @@ const departments = [
 
 export function Features() {
   return (
-    <section className="bg-muted/30 py-20 lg:py-24">
+    <section className="bg-muted/30 py-20 lg:py-24 overflow-hidden">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
           <h2 className="mb-2 font-display text-3xl font-bold text-primary sm:text-4xl">Our Departments</h2>

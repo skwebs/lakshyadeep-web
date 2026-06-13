@@ -50,7 +50,17 @@ export default function ContactPage() {
                       <h3 className="font-bold text-primary">
                         Phone & WhatsApp
                       </h3>
-                      <p className="text-foreground/70">{INSTITUTE_DETAILS.contact.phoneDisplay}</p>
+                      <div className="flex flex-col text-foreground/70">
+                        {INSTITUTE_DETAILS.contact.phoneDisplay.split(",").map((num, i) => (
+                          <a 
+                            key={i}
+                            href={`tel:${num.replace(/\s/g, "")}`}
+                            className="hover:text-primary transition-colors"
+                          >
+                            {num.trim()}
+                          </a>
+                        ))}
+                      </div>
                     </div>
                   </div>
 
